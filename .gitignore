@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+.venv
+
+# ==============================
+# CREDENTIALS — NEVER COMMIT
+# ==============================
+.env
+
+# Google service account key files
+*-service-account*.json
+*credentials*.json
+*serviceaccount*.json
+engaged-plasma*.json
+*.json
+
+# ==============================
+# OUTPUT FILES
+# ==============================
+textract_output.json
+textract_output.md
+extracted_data.json
+extracted_data.md
+
+# Input documents
+sample_docs/*
+!sample_docs/.gitkeep
+temp_page_*.png
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log

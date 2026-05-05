@@ -1,0 +1,13 @@
+# Google Document AI
+google-cloud-documentai>=2.20.0
+google-auth>=2.22.0
+
+# Amazon Textract
+boto3>=1.34.0
+
+# PDF Processing
+PyMuPDF>=1.23.0
+Pillow>=10.0.0
+
+# Environment
+python-dotenv>=1.0.0
